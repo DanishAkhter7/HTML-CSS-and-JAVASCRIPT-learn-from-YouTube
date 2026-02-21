@@ -1,0 +1,29 @@
+.special{
+    color: yellow;
+}
+em.special,span.special{
+    color: blueviolet;
+    font-weight: bold;
+}
+h3 a:hover{
+    color: gray;
+    text-decoration: none;
+}h1+p#one{
+    font-size: 200%;
+}li{
+    list-style: lower-roman;
+}em.special{
+    background-color: black;
+    padding: 5px;
+}p#two{
+    color: chocolate;
+}
+li[class="a"]{
+    color: aqua;
+}li[class="ab"]{
+    color: blue;
+}li[class]{
+    font-size: 50px;
+}li[class~="a"]{
+    color: chocolate;
+}

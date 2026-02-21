@@ -1,0 +1,52 @@
+h1{
+    color: blue;
+background-color: yellow
+}
+body{
+    background-color: rgb(128, 180, 78);
+}
+button{
+    background-color: cornflowerblue;
+    color: white;
+}
+.head-class{
+    background-color: aqua;
+    color: brown;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    background-color: aquamarine;
+    text-align: center;
+}
+#box{
+    width: 100px;
+    height: 100px;
+    color: aqua;
+    background-color: chocolate;
+}
+.box2{
+    height: 170px;
+    width: 150px;
+    background-color: azure;
+    font-size: 20px;
+}
+#div3{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+    background-color: rgb(239, 235, 243);
+    color: blanchedalmond;
+}
+.dark{
+    background-color: black;
+    color: white;
+}
+.lite{
+    background-color: white;
+    color: black;
+}
